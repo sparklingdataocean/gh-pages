@@ -3,7 +3,7 @@ layout:     post
 title:      "Semantic Similarity Is Not Evidence"
 subtitle:   "How relationship-aware diagnostics reveal when text-only embeddings miss what the data actually supports"
 date:       2026-3-3 12:00:00
-author:     "Melenar"
+author:     "Graph AI Studio"
 header-img: "img/citPage14.jpg"
 ---
 

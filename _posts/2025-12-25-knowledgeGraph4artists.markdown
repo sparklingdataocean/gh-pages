@@ -3,7 +3,7 @@ layout:     post
 title:      "Giving AI a Shared Language with Unified Knowledge Graphs"
 subtitle:   "Country Borders as a Lens on Multimodal Embeddings"
 date:       2025-12-25 12:00:00
-author:     "Melenar"
+author:     "Graph AI Studio"
 header-img: "img/ukgPage8f.jpg"
 ---
 

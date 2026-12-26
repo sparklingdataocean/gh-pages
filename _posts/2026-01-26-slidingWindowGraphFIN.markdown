@@ -3,7 +3,7 @@ layout:     post
 title:      "Monitoring Market Topology Shifts"
 subtitle:   "Sliding-graph embeddings for SPY vs sector ETFs"
 date:       2026-01-26 12:00:00
-author:     "Melenar"
+author:     "Graph AI Studio"
 header-img: "img/finsg15e.jpg"
 ---
 

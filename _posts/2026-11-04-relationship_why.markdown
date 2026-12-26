@@ -3,7 +3,7 @@ layout:     post
 title:      "Relationships, Language, and Trust in AI"
 subtitle:   "What language models recover, what explicit structure adds, and what we can establish before relying on an answer"
 date:       2026-11-4 12:00:00
-author:     "Melenar"
+author:     "Graph AI Studio"
 header-img: "img/whyMapPage3b.png"
 ---
 
